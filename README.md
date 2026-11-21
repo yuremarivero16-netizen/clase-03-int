@@ -11,3 +11,7 @@
 ---
 
  Adjunto links: [[CUADERNO](
+inflacion
+que es?
+dato https://www.oecd.org/es/data/indicators/inflation-cpi.html
+

@@ -1,0 +1,5 @@
+rol: soy analista de datos económicos.
+contexto; tengo excel con la inflación mensual de la argentina 2025 con valores oficiales del indec.
+requerimiento: tengo que preparar indicadores claros y una tabla resumida.
+tarea: usar el excle para calcular variaciones, generar indicadores y excel resumido, crear una paguna simple html simple y explicar como subir todo a github y ubicar en netlify
+salida explicar paso a paso para un estudiante pricipiante.
